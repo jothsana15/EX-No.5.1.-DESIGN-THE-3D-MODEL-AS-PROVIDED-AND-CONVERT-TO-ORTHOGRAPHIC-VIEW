@@ -33,9 +33,13 @@ Switch to drawing mode from design mode
 2. Select the projected view to generate orthographic projections
 
 ## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+
+<img width="768" height="696" alt="Screenshot 2026-12-04 205124" src="https://github.com/user-attachments/assets/5a16f6c8-fb13-4c4e-9728-a174370f98fe" />
+
 
 ## OUTPUT
+
+<img width="722" height="502" alt="Screenshot 2026-12-04 205730" src="https://github.com/user-attachments/assets/4826deb8-be6c-4240-8b1a-a860211990cc" />
 
 
 ## RESULT:
